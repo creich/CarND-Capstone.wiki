@@ -6,4 +6,4 @@ I am asking you humbly to remove your Github account so that we can use it. I do
 
 What do you think about it? You can contact us via schreib@coderitter.io
 
-Best regards René
+Best regards Renéééé
